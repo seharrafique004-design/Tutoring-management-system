@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - EduConnect</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <a href="index.html" class="logo">Edu<span>Connect</span></a>
+                <h2>Create Account</h2>
+                <p>Join EduConnect as Student or Tutor</p>
+            </div>
+            
+            <form id="registerForm" class="auth-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName"><i class="fas fa-user"></i> First Name</label>
+                        <input type="text" id="firstName" placeholder="Enter first name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName"><i class="fas fa-user"></i> Last Name</label>
+                        <input type="text" id="lastName" placeholder="Enter last name" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+                    <input type="tel" id="phone" placeholder="Enter phone number" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="password"><i class="fas fa-lock"></i> Password</label>
+                        <input type="password" id="password" placeholder="Create password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword"><i class="fas fa-lock"></i> Confirm Password</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+                    </div>
+                </div>
+                
+                <div class="role-selection">
+                    <h3>Register as:</h3>
+                    <div class="role-grid">
+                        <label class="role-option-large">
+                            <input type="radio" name="userType" value="student" checked>
+                            <div class="role-card-large">
+                                <i class="fas fa-user-graduate"></i>
+                                <h4>Student</h4>
+                                <p>Learn from expert tutors, access courses, and track progress</p>
+                                <ul>
+                                    <li>Browse courses and tutors</li>
+                                    <li>Book live classes</li>
+                                    <li>Submit assignments</li>
+                                    <li>Track learning progress</li>
+                                </ul>
+                            </div>
+                        </label>
+                        <label class="role-option-large">
+                            <input type="radio" name="userType" value="tutor">
+                            <div class="role-card-large">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                                <h4>Tutor</h4>
+                                <p>Share knowledge, conduct classes, and earn money</p>
+                                <ul>
+                                    <li>Create courses and content</li>
+                                    <li>Conduct live sessions</li>
+                                    <li>Upload study materials</li>
+                                    <li>Track earnings</li>
+                                </ul>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+                
+                <div id="tutorFields" class="hidden">
+                    <div class="form-group">
+                        <label for="qualification"><i class="fas fa-graduation-cap"></i> Highest Qualification</label>
+                        <input type="text" id="qualification" placeholder="e.g., M.Tech, PhD">
+                    </div>
+                    <div class="form-group">
+                        <label for="experience"><i class="fas fa-briefcase"></i> Years of Experience</label>
+                        <select id="experience" required>
+                            <option value="">Select experience</option>
+                            <option value="0-2">0-2 years</option>
+                            <option value="3-5">3-5 years</option>
+                            <option value="6-10">6-10 years</option>
+                            <option value="10+">10+ years</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="subjects"><i class="fas fa-book"></i> Subjects to Teach</label>
+                        <input type="text" id="subjects" placeholder="e.g., Mathematics, Physics">
+                    </div>
+                </div>
+                
+                <div class="form-group terms">
+                    <label class="checkbox">
+                        <input type="checkbox" id="terms" required>
+                        <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                
+                <div class="auth-footer">
+                    <p>Already have an account? <a href="login.html">Login here</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
